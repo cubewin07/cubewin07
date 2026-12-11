@@ -1,61 +1,123 @@
-# Hi, I'm Brian Le 👋
-
-**Software Engineer & CS Student at the University of Waikato (New Zealand).**  
-I focus on backend systems, data engineering, and high-performance application architectures. I learn by building mental models from first principles and shipping real things to production.
-
-- 🌿 **Research Fellow (Nov 2026 – Feb 2027):** Engineering industrial process simulation software (Python/Django) at **Ahuora Smart Energy Systems**.
-- 🎬 **Featured Build:** [**Movie Explorer**](https://cubewin07.github.io/movie-explorer) — production social platform featuring real-time WebSockets, multi-level caching (Caffeine + Upstash Redis), and Prometheus observability.
-- 🎨 **Self-Hosted Tools:** [**customReadmeSVG**](https://github.com/cubewin07/customReadmeSVG) — serverless GraphQL card engine generating the live dynamic metrics below.
-
----
-
-### ⚡ Live Metrics
-*Generated on-the-fly by my [`customReadmeSVG`](https://github.com/cubewin07/customReadmeSVG) engine on Netlify Edge.*
+<a href="https://github.com/cubewin07/customReadmeSVG">
+  <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/signature?name=Brian%20Le" alt="Brian Le: contributions over the last 12 months, drawn as ridgelines" width="100%" />
+</a>
 
 <p align="center">
-  <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/stats?version=v1&layout=ring&theme=tokyonight" alt="GitHub Stats" width="48%" />
-  &nbsp;
-  <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/languages?version=v1&layout=polyglot&langs_count=12&theme=tokyonight" alt="Top Languages" width="48%" />
+  <b>Software engineer and CS student at the University of Waikato, New Zealand.</b><br/>
+  Backend systems, data-heavy apps and native macOS tools, built from first principles and shipped.
 </p>
 
----
+<p align="center">
+  <a href="mailto:tanthang071208@gmail.com"><img src="https://img.shields.io/badge/Email-tanthang071208%40gmail.com-0b2a8c?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Hamilton%2C_NZ-0b2a8c?style=flat-square" alt="Based in Hamilton, New Zealand" />
+  <img src="https://img.shields.io/badge/Research_Fellow-Ahuora_Smart_Energy-ff7a2f?style=flat-square" alt="Research Fellow at Ahuora Smart Energy Systems" />
+</p>
 
-### 🚀 Key Projects
+## Now
 
-#### 🎬 [Movie Explorer](https://cubewin07.github.io/movie-explorer) · [Live Demo](https://cubewin07.github.io/movie-explorer)
-`Java 21` · `Spring Boot 3` · `React 19` · `PostgreSQL` · `Redis` · `Caffeine` · `Flyway` · `STOMP WebSockets`
-- **Multi-Level Caching:** L1 in-memory (Caffeine + Kryo serialization) + L2 distributed (Upstash Redis) with automated eviction hooks.
-- **Real-Time Messaging:** Bi-directional STOMP over WebSockets for chat feeds, live presence, and unread notification tracking.
-- **Production Architecture:** Flyway migrations for zero-downtime DB versioning, JWT RBAC security, and Prometheus + Actuator telemetry.
+- 🌿 **Research Fellow, Nov 2026 – Feb 2027:** building industrial process simulation software in Python and Django at **Ahuora Smart Energy Systems**.
+- 🖥️ **Shipping native macOS apps in Swift 6:** a video wallpaper for the desktop *and* the lock screen, and a system monitor for the menu bar.
+- 🎨 **Every card on this page is drawn by [customReadmeSVG](https://github.com/cubewin07/customReadmeSVG)**, my own serverless SVG engine, live from the GitHub API.
 
-#### 🎨 [customReadmeSVG](https://github.com/cubewin07/customReadmeSVG) · [Live Demo](https://lucent-sprite-e50312.netlify.app/)
-`Node.js` · `Vite` · `GitHub GraphQL API` · `Netlify Serverless`
-- Dynamic SVG generator deployed on Netlify Edge with a pluggable card architecture, multi-theme engine, and memory caching to respect rate limits.
+## Featured work
 
-#### 🤖 AgentOS & AI Infrastructure
-`TypeScript` · `Spring Boot 3` · `Docker` · `Ollama` · `GitHub App API`
-- **AgentOS:** VPS control-plane for isolated developer agent orchestration (collaborative build with Hien Tran).
-- **AI Code Reviewer:** Event-driven Spring Boot webhook service with GitHub App auth dispatching automated reviews via local LLMs.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://cubewin07.github.io/movie-explorer">🎬 Movie Explorer</a></h3>
+      A social platform for film fans, with live chat and presence.<br/><br/>
+      • Two-level cache: Caffeine + Kryo in memory, Upstash Redis behind it<br/>
+      • STOMP over WebSockets for chat, presence and unread counts<br/>
+      • Flyway migrations, JWT role-based access, Prometheus metrics<br/><br/>
+      <code>Java 21</code> <code>Spring Boot 3</code> <code>React 19</code> <code>PostgreSQL</code> <code>Redis</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/cubewin07/macos-video-wallpaper">🌄 Video Wallpaper</a></h3>
+      Your own looping videos on the macOS desktop and the lock screen, from a menu bar app.<br/><br/>
+      • Per-monitor videos, or one video spanned across all of them<br/>
+      • Lock screen through macOS's own Aerials player; no <code>sudo</code>, no SIP changes<br/>
+      • Metal ripples on the desktop; pauses on battery and heat<br/><br/>
+      <code>Swift 6</code> <code>AppKit</code> <code>SwiftUI</code> <code>Metal</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/cubewin07/iStats">📊 iStats</a></h3>
+      A native menu bar system monitor for CPU, memory, disk, network and thermals.<br/><br/>
+      • Swift 6 concurrency with no third-party dependencies<br/>
+      • Plain-English verdicts before the raw telemetry<br/>
+      • Readings stay in memory: nothing written to disk or sent anywhere<br/><br/>
+      <code>Swift 6</code> <code>AppKit</code> <code>SwiftUI</code> <code>IOKit</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/cubewin07/financial-management">💸 Financial Management</a></h3>
+      A personal finance dashboard that reads your receipts for you.<br/><br/>
+      • Receipt scanning with Gemini vision, with a review step before anything is saved<br/>
+      • Safe-to-spend, burn rate and an end-of-month forecast<br/>
+      • Subscriptions with skip-a-cycle and renewal alerts<br/><br/>
+      <code>React</code> <code>Vite</code> <code>Supabase</code> <code>Gemini</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://cubewin07.github.io/Dashboard-N8N-tasks/">🏢 AI Office</a></h3>
+      A 3D low-poly office in the browser where AI employees walk, work, queue for approval and chat.<br/><br/>
+      • One floor per department, with the boss floor on top<br/>
+      • Guided demo mode, tested on desktop and phone with Playwright<br/><br/>
+      <code>TypeScript</code> <code>React Three Fiber</code> <code>Zustand</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/cubewin07/customReadmeSVG">🎨 customReadmeSVG</a></h3>
+      The engine behind this page: 16 cards, from contribution plates to a repo city.<br/><br/>
+      • GitHub GraphQL to SVG on Netlify functions, with caching for rate limits<br/>
+      • Embedded fonts, so cards render the same inside GitHub's image proxy<br/>
+      • 16 themes and a studio site to design your own<br/><br/>
+      <code>Node.js</code> <code>GraphQL</code> <code>SVG</code> <code>Netlify</code>
+    </td>
+  </tr>
+</table>
 
----
+**Also:** [AI Code Reviewer](https://github.com/cubewin07/AI_Code_reviewer), a GitHub App that reviews every push and PR with a ReAct agent (Java 21, Spring Boot) · [AnimeLog](https://github.com/cubewin07/animeLog), an anime and book journal for reflections, not just ratings (Django, React) · [anime-stage](https://github.com/cubewin07/anime-stage), pixel-art anime characters for spare terminal panes (Python) · [skills-hub](https://github.com/cubewin07/skills-hub), an npx CLI that installs agent skills into a project.
 
-### 🛠 Core Stack
+## Shipping, live
 
-- **Backend & Systems:** Java (Spring Boot 3, Spring Security, JPA/Hibernate, WebSockets), Python (Django), C# (.NET), C++
-- **Frontend & Web:** React 19, JavaScript / TypeScript, TanStack Query, TailwindCSS
-- **Data & DevOps:** PostgreSQL (Supabase), Redis, Flyway, Docker, Prometheus, Linux/VPS
+<img src="https://lucent-sprite-e50312.netlify.app/cubewin07/trace" alt="Commits per week over the last 12 months, one lane per public repository" width="100%" />
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://lucent-sprite-e50312.netlify.app/cubewin07/stats?layout=hud&theme=dark" />
+    <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/stats?layout=hud&theme=light" alt="Contributions, commits, pull requests and streak, with an overall rank" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://lucent-sprite-e50312.netlify.app/cubewin07/languages?layout=treemap&theme=dark" />
+    <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/languages?layout=treemap&theme=light" alt="Languages by bytes of code, as a treemap" width="49%" />
+  </picture>
+</p>
 
-### 🧠 Principles & Mental Models
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://lucent-sprite-e50312.netlify.app/cubewin07/clock?tz=Pacific/Auckland&theme=dark" />
+    <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/clock?tz=Pacific/Auckland&theme=light" alt="Commits by hour of day in New Zealand time" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://lucent-sprite-e50312.netlify.app/cubewin07/activity?layout=radial&theme=dark" />
+    <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/activity?layout=radial&theme=light" alt="A year of daily contributions as a ring" width="49%" />
+  </picture>
+</p>
 
-- **Mental Models First:** Build a concrete understanding of runtime internals, OS mechanics, and data flow before implementing or delegating.
-- **Intent-Level Verification:** Stress-test architectural intent and edge cases rather than accepting surface-level syntax or AI-generated output blindly.
-- **Active Recall & Deep Work:** Retain and master CS fundamentals through deliberate practice, structured spaced repetition, and focused deep work.
-- **Production Rigor:** Design with failure in mind from day one — network partitions, cache invalidations, and connection saturation.
+<img src="https://lucent-sprite-e50312.netlify.app/cubewin07/city" alt="Public repositories as an isometric city: height is commits, lit windows mean a push this week" width="100%" />
 
----
+## Toolbox
 
-### 📬 Connect
+- **Backend:** Java (Spring Boot 3, Spring Security, JPA), Python (Django), C# (.NET), C++
+- **Frontend:** React 19, TypeScript, TanStack Query, Tailwind CSS, three.js
+- **Apple:** Swift 6, AppKit, SwiftUI, Metal
+- **Data and ops:** PostgreSQL (Supabase), Redis, Flyway, Docker, Prometheus, Linux
 
-[tanthang071208@gmail.com](mailto:tanthang071208@gmail.com) · [github.com/cubewin07](https://github.com/cubewin07) · [Portfolio](https://cubewin07.github.io/movie-explorer) · Hamilton, New Zealand 🇳🇿
+## How I work
+
+- **Mental model first.** I want to know what the runtime, the OS and the data are doing before I write the code, or hand it to an AI.
+- **Check the intent, not the syntax.** Edge cases and failure modes get tested, including in code a model wrote.
+- **Design for failure from day one.** Network partitions, stale caches and saturated connections are the normal case, not the edge case.
+
+<sub>Cards refresh from the GitHub API about once an hour. Made with <a href="https://github.com/cubewin07/customReadmeSVG">customReadmeSVG</a>.</sub>
