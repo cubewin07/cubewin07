@@ -1,5 +1,5 @@
 <a href="https://github.com/cubewin07/customReadmeSVG">
-  <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/signature?name=Brian%20Le" alt="Brian Le: contributions over the last 12 months, drawn as ridgelines" width="100%" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/hero.svg" alt="Brian Le: the last 12 months of contributions as an animated scene, a different one each week" width="100%" />
 </a>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 - 🌿 **Research Fellow, Nov 2026 – Feb 2027:** building industrial process simulation software in Python and Django at **Ahuora Smart Energy Systems**.
 - 🖥️ **Shipping native macOS apps in Swift 6:** a video wallpaper for the desktop *and* the lock screen, and a system monitor for the menu bar.
-- 🎨 **Every card on this page is drawn by [customReadmeSVG](https://github.com/cubewin07/customReadmeSVG)**, my own serverless SVG engine, live from the GitHub API.
+- 🎨 **Every card on this page is drawn by [customReadmeSVG](https://github.com/cubewin07/customReadmeSVG)**, my own SVG engine, and redrawn from my GitHub data every week.
 
 ## Featured work
 
@@ -68,7 +68,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/cubewin07/customReadmeSVG">🎨 customReadmeSVG</a></h3>
-      The engine behind this page: 16 cards, from contribution plates to a repo city.<br/><br/>
+      The engine behind this page: 16 cards and more than 50 animated scenes, from a language pizza to a repo city.<br/><br/>
       • GitHub GraphQL to SVG on Netlify functions, with caching for rate limits<br/>
       • Embedded fonts, so cards render the same inside GitHub's image proxy<br/>
       • 16 themes and a studio site to design your own<br/><br/>
@@ -81,31 +81,40 @@
 
 ## Shipping, live
 
-<img src="https://lucent-sprite-e50312.netlify.app/cubewin07/trace" alt="Commits per week over the last 12 months, one lane per public repository" width="100%" />
+<img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/trace.svg" alt="Commits per week over the last 12 months, one lane per public repository" width="100%" />
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://lucent-sprite-e50312.netlify.app/cubewin07/stats?layout=hud&theme=dark" />
-    <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/stats?layout=hud&theme=light" alt="Contributions, commits, pull requests and streak, with an overall rank" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://lucent-sprite-e50312.netlify.app/cubewin07/languages?layout=treemap&theme=dark" />
-    <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/languages?layout=treemap&theme=light" alt="Languages by bytes of code, as a treemap" width="49%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/languages-pizza.svg" alt="Languages as slices of a pizza, cut to their share of the code" width="49%" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/repos-stickers.svg" alt="Public repositories as stickers on a laptop lid" width="49%" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://lucent-sprite-e50312.netlify.app/cubewin07/clock?tz=Pacific/Auckland&theme=dark" />
-    <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/clock?tz=Pacific/Auckland&theme=light" alt="Commits by hour of day in New Zealand time" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://lucent-sprite-e50312.netlify.app/cubewin07/activity?layout=radial&theme=dark" />
-    <img src="https://lucent-sprite-e50312.netlify.app/cubewin07/activity?layout=radial&theme=light" alt="A year of daily contributions as a ring" width="49%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/stats-pet.svg" alt="A pocket pet that eats contributions" width="49%" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/rhythm-beatbox.svg" alt="Contributions by weekday as a drum machine pattern" width="49%" />
 </p>
 
-<img src="https://lucent-sprite-e50312.netlify.app/cubewin07/city" alt="Public repositories as an isometric city: height is commits, lit windows mean a push this week" width="100%" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/activity-laundry.svg" alt="Twelve months of contributions on a washing line" width="49%" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/dossier-figure.svg" alt="Brian Le as an action figure, with top languages as accessories" width="49%" />
+</p>
+
+<details>
+<summary><b>More scenes from the same year</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/terminal-crash.svg" alt="A blue screen that stops at the share of active days" width="49%" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/activity-garden.svg" alt="A plant for every week, as tall as the week was busy" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/clock-windows.svg" alt="Commit hours in New Zealand time as lit windows" width="49%" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/repos-marquee.svg" alt="Repositories taking turns on a cinema sign" width="49%" />
+</p>
+
+<img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/city.svg" alt="Public repositories as an isometric city: height is commits, lit windows mean a push this week" width="100%" />
+
+</details>
 
 ## Toolbox
 
@@ -120,4 +129,4 @@
 - **Check the intent, not the syntax.** Edge cases and failure modes get tested, including in code a model wrote.
 - **Design for failure from day one.** Network partitions, stale caches and saturated connections are the normal case, not the edge case.
 
-<sub>Cards refresh from the GitHub API about once an hour. Made with <a href="https://github.com/cubewin07/customReadmeSVG">customReadmeSVG</a>.</sub>
+<sub>Cards are redrawn every Monday, New Zealand time, and the banner changes scene each week. Made with <a href="https://github.com/cubewin07/customReadmeSVG">customReadmeSVG</a>.</sub>
