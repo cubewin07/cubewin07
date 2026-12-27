@@ -1,5 +1,5 @@
 <a href="https://github.com/cubewin07/customReadmeSVG">
-  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/hero.svg" alt="Brian Le: the last 12 months of contributions as an animated scene, a different one each week" width="100%" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/signature-breakout.svg" alt="A self-playing brick breaker: every brick is a day with contributions, and clearing them lights up the name Brian Le" width="100%" />
 </a>
 
 <p align="center">
@@ -129,4 +129,4 @@
 - **Check the intent, not the syntax.** Edge cases and failure modes get tested, including in code a model wrote.
 - **Design for failure from day one.** Network partitions, stale caches and saturated connections are the normal case, not the edge case.
 
-<sub>Cards are redrawn every Monday, New Zealand time, and the banner changes scene each week. Made with <a href="https://github.com/cubewin07/customReadmeSVG">customReadmeSVG</a>.</sub>
+<sub>Cards are redrawn every Monday, New Zealand time. In the banner, every brick is a day I contributed. Made with <a href="https://github.com/cubewin07/customReadmeSVG">customReadmeSVG</a>.</sub>
