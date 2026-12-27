@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:tanthang071208@gmail.com"><img src="https://img.shields.io/badge/Email-tanthang071208%40gmail.com-0b2a8c?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Hamilton%2C_NZ-0b2a8c?style=flat-square" alt="Based in Hamilton, New Zealand" />
-  <img src="https://img.shields.io/badge/Research_Fellow-Ahuora_Smart_Energy-ff7a2f?style=flat-square" alt="Research Fellow at Ahuora Smart Energy Systems" />
+  <a href="mailto:tanthang071208@gmail.com"><img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/tag-email.svg" alt="Email: tanthang071208@gmail.com" height="52" /></a>
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/tag-place.svg" alt="Based in Hamilton, New Zealand" height="52" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/tag-role.svg" alt="Research Fellow at Ahuora Smart Energy Systems" height="52" />
 </p>
 
 ## Now
