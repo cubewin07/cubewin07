@@ -4,9 +4,13 @@
 </a>
 </p>
 
-**Software engineer and CS student at the University of Waikato, New Zealand.** I build backend systems, data-heavy apps and native macOS tools.
+**Software engineer and CS student at the University of Waikato, New Zealand.** I build backend systems, data-heavy apps and native macOS tools, and I like knowing how each one works underneath.
 
-Until February 2027 I'm a Research Fellow at **Ahuora Smart Energy Systems**, building industrial process simulation software in Python and Django.
+What I'm working on now:
+
+- **Industrial process simulation** in Python and Django, as a Research Fellow at **Ahuora Smart Energy Systems** until February 2027.
+- **Native macOS apps** in Swift 6: a video wallpaper for the desktop and lock screen, and a system monitor for the menu bar.
+- **[ShopDesk](https://github.com/cubewin07/shopdesk)**, one inbox for several online shops, where Claude answers routine questions and the owner approves the rest.
 
 Hamilton, NZ · [tanthang071208@gmail.com](mailto:tanthang071208@gmail.com)
 
@@ -20,6 +24,15 @@ Hamilton, NZ · [tanthang071208@gmail.com](mailto:tanthang071208@gmail.com)
   <a href="https://github.com/cubewin07/macos-video-wallpaper"><img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/repos/macos-video-wallpaper.svg" alt="Video Wallpaper: Your own looping videos on the Mac desktop and lock screen." width="410" /></a>
   <a href="https://github.com/cubewin07/iStats"><img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/repos/iStats.svg" alt="iStats: CPU, memory, network and heat, in plain English from the menu bar." width="410" /></a>
 </p>
+
+**Under the hood**
+
+- **Movie Explorer:** a two-level cache, with Caffeine in memory and Redis behind it. Chat and presence run over STOMP WebSockets.
+- **Financial Management:** Gemini reads the receipt, and you review every line before it is saved. It also forecasts the end of the month.
+- **AI Office:** one floor per department in React Three Fiber, tested on desktop and phone with Playwright.
+- **customReadmeSVG:** GitHub's GraphQL API in, SVG out, with fonts embedded so a card looks the same everywhere.
+- **Video Wallpaper:** plays on the lock screen through macOS's own Aerials player, with no `sudo` and no SIP changes.
+- **iStats:** reads the kernel directly with no third-party packages, and never writes a reading to disk.
 
 <details>
 <summary><b>More projects</b></summary>
@@ -44,12 +57,17 @@ Coursework and first tries are on [the full shelf](https://github.com/cubewin07/
 
 <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/trace.svg" alt="Commits per week over the last 12 months, one lane per public repository" width="100%" />
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/city-cobalt.svg" alt="Public repositories as an isometric city: height is commits, lit windows mean a push this week" height="230" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/clock-cobalt.svg" alt="Commit hours in New Zealand time as lit windows in an apartment block" height="230" />
+</p>
+
 ## Toolbox
 
-- **Backend:** Java (Spring Boot 3, Spring Security, JPA), Python (Django), C# (.NET), C++
-- **Frontend:** React 19, TypeScript, TanStack Query, Tailwind CSS, three.js
-- **Apple:** Swift 6, AppKit, SwiftUI, Metal
-- **Data and ops:** PostgreSQL (Supabase), Redis, Flyway, Docker, Prometheus, Linux
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/repos/toolbox-phone.svg" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/repos/toolbox.svg" alt="Backend: Java, Spring Boot 3, Spring Security, JPA, Python, Django, C#, .NET, C++. Frontend: React 19, TypeScript, TanStack Query, Tailwind CSS, three.js. Apple: Swift 6, AppKit, SwiftUI, Metal. Data and ops: PostgreSQL, Supabase, Redis, Flyway, Docker, Linux, Prometheus." />
+</picture>
 
 ## How I work
 
@@ -57,4 +75,4 @@ Coursework and first tries are on [the full shelf](https://github.com/cubewin07/
 - **Check the intent, not the syntax.** Edge cases and failure modes get tested, including in code a model wrote.
 - **Design for failure from day one.** Network partitions, stale caches and saturated connections are the normal case, not the edge case.
 
-<sub>Drawn with <a href="https://github.com/cubewin07/customReadmeSVG">customReadmeSVG</a>. The banner and the chart are redrawn from my GitHub data every Monday.</sub>
+<sub>Drawn with <a href="https://github.com/cubewin07/customReadmeSVG">customReadmeSVG</a>. The banner, the chart, the city and the clock are redrawn from my GitHub data every Monday.</sub>
