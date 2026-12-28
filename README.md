@@ -4,6 +4,12 @@
 </a>
 </p>
 
+<p align="center">
+  <a href="mailto:tanthang071208@gmail.com"><img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/tag-email.svg" alt="Email: tanthang071208@gmail.com" height="52" /></a>
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/tag-place.svg" alt="Based in Hamilton, New Zealand" height="52" />
+  <img src="https://raw.githubusercontent.com/cubewin07/customReadmeSVG/main/assets/live/tag-role.svg" alt="Research Fellow at Ahuora Smart Energy Systems" height="52" />
+</p>
+
 **Software engineer and CS student at the University of Waikato, New Zealand.** I build backend systems, data-heavy apps and native macOS tools, and I like knowing how each one works underneath.
 
 What I'm working on now:
@@ -11,8 +17,6 @@ What I'm working on now:
 - **Industrial process simulation** in Python and Django, as a Research Fellow at **Ahuora Smart Energy Systems** until February 2027.
 - **Native macOS apps** in Swift 6: a video wallpaper for the desktop and lock screen, and a system monitor for the menu bar.
 - **[ShopDesk](https://github.com/cubewin07/shopdesk)**, one inbox for several online shops, where Claude answers routine questions and the owner approves the rest.
-
-Hamilton, NZ · [tanthang071208@gmail.com](mailto:tanthang071208@gmail.com)
 
 ## Selected work
 
